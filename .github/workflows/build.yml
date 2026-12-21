@@ -17,4 +17,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: watcher-mod
-          path: build/libs/*.jar
+          path: watcher_mod_1.20.1/build/libs/*.jar
