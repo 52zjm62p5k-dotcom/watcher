@@ -1,0 +1,4 @@
+Сборка: залей всё содержимое папки в репозиторий GitHub (с .github), в Actions скачай crawler-mod.
+Звуки ElevenLabs: см. tools/generate_sounds.py (инструкция внутри файла).
+Готовые заглушки звуков уже лежат в src/main/resources/assets/crawler/sounds.
+В игре: /summon crawler:crawler ~ ~ ~15

@@ -1,0 +1,194 @@
+{
+ "breath": {
+  "sounds": [
+   {
+    "name": "crawler:breath_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:breath_2",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:breath_3",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "crawl": {
+  "sounds": [
+   {
+    "name": "crawler:crawl_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:crawl_2",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:crawl_3",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "wall": {
+  "sounds": [
+   {
+    "name": "crawler:wall_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:wall_2",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:wall_3",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "detect": {
+  "sounds": [
+   {
+    "name": "crawler:detect_1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "crawler:detect_2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "chase": {
+  "sounds": [
+   {
+    "name": "crawler:chase_1",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "crawler:chase_2",
+    "attenuation_distance": 28
+   }
+  ]
+ },
+ "growl": {
+  "sounds": [
+   {
+    "name": "crawler:growl_1",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "crawler:growl_2",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "crawler:growl_3",
+    "attenuation_distance": 28
+   }
+  ]
+ },
+ "dash": {
+  "sounds": [
+   {
+    "name": "crawler:dash_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:dash_2",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "dash_land": {
+  "sounds": [
+   {
+    "name": "crawler:dash_land_1",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "roar": {
+  "sounds": [
+   {
+    "name": "crawler:roar_1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "crawler:roar_2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "attack": {
+  "sounds": [
+   {
+    "name": "crawler:attack_1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "crawler:attack_2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "swipe": {
+  "sounds": [
+   {
+    "name": "crawler:swipe_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:swipe_2",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "hit": {
+  "sounds": [
+   {
+    "name": "crawler:hit_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:hit_2",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "search": {
+  "sounds": [
+   {
+    "name": "crawler:search_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:search_2",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "lost": {
+  "sounds": [
+   {
+    "name": "crawler:lost_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:lost_2",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "hurt": {
+  "sounds": [
+   {
+    "name": "crawler:hurt_1",
+    "attenuation_distance": 20
+   },
+   {
+    "name": "crawler:hurt_2",
+    "attenuation_distance": 20
+   }
+  ]
+ }
+}
